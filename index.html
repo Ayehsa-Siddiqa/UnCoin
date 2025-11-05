@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Navbar with Sidebar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" rel="stylesheet">
+    <!-- Slick CSS CDN -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom ">
+        <div class="container">
+
+            <!-- Left: Logo -->
+            <a class="navbar-brand fw-bold" href="#">
+                <img src="images/logo/logo.svg" alt="Logo" width="200px">
+            </a>
+
+            <!-- Right: Toggler for mobile only -->
+            <button class="navbar-toggler d-lg-none ms-auto" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileSidebar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Desktop Menu: visible on large screens -->
+            <div class="collapse navbar-collapse d-none d-lg-flex justify-content-between">
+                <!-- Nav links -->
+                <ul class="navbar-nav ms-auto d-flex flex-row ">
+                    
+                    
+                    <li class="nav-item right-border"><a class="nav-link" href="#">Services</a></li>
+                    <li class="nav-item right-border"><a class="nav-link" href="#">Products</a></li>
+
+                    <li class="nav-item right-border"><a class="nav-link" href="#">Blogs</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="#">Exchange</a></li>
+                </ul>
+
+                <!-- Right side buttons -->
+                <div class="d-flex">
+                    <a href="/in/home?type=login" class="btn btn-outline-dark header-login-btn">Login</a>
+                    <a href="#" class="btn get-app-btn">Get Our App <i class="fas fa-download ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Offcanvas Sidebar for Mobile -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileSidebar">
+        <div class="offcanvas-header">
+            <button type="button" class="btn" data-bs-dismiss="offcanvas"> <img src="images/logo/cross.efed8304.svg"
+                    alt=""></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav"> 
+                <li class="nav-item"><a class="nav-link" href="#"> Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+
+                <li class="nav-item"><a class="nav-link" href="#">Blogs</a></li>
+
+                <li class="nav-item"><a class="nav-link" href="#">Exchange</a></li>
+                <li class="nav-item mt-3">
+                    <a href="#" class="btn btn-outline-light w-100">Login</a>
+                </li>
+                <li class="nav-item mt-2">
+                    <a href="#" class="btn get-app-btn w-100">Get Our App <i class="fas fa-download ms-1"></i></a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!-- banner section -->
+
+    <div class="banner_sec d-block w-100">
+        <div class="custom_container">
+            <div class="inner-banner-section row gap-5 gap-lg-0">
+                <div class="inner-banner-content col-12 col-lg-5">
+                    <h2> India’s Trusted Bitcoin & Crypto Trading Platform</h2>
+                    <p>
+                        At Unocoin, we empower our customers to unlock financial freedom by providing seamless and
+                        reliable
+                        access to the revolutionary $1 trillion Bitcoin and cryptocurrency ecosystem.
+                    </p>
+                    <div class="banner-input-group d-flex gap-2 gap-sm-3">
+                        <input type="text" placeholder="Enter mobile number" />
+                        <button>Get Started</button>
+                    </div>
+                </div>
+
+                <div class="inner-banner-table col-12 col-lg-7">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="inr">INR</button>
+                        <button class="tab-btn" data-tab="btc">BTC</button>
+                        <button class="tab-btn" data-tab="usdt">USDT</button>
+                    </div>
+
+                    <div class="tab-content h-100 active" id="inr">
+                        <table class="crypto-table">
+                            <thead class="sticky-top bg-white">
+                                <tr>
+                                    <th>Coin</th>
+                                    <th>Coin Name</th>
+                                    <th>Price (INR)</th>
+                                    <th>Change</th>
+                                    <th>Volume (INR)</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon"> <span>BTC</span>
+                                    </td>
+                                    <td class="grey-color">Bitcoin</td>
+                                    <td>1,02,75,000.00</td>
+                                    <td class="green">+1.73</td>
+                                    <td>215250</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon"> <span>BCH</span></td>
+                                    <td class="grey-color">Bitcoin Cash</td>
+                                    <td>47,990.00</td>
+                                    <td class="green">+1.03</td>
+                                    <td>1134088</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span> ETH</span>
+                                    </td>
+                                    <td class="grey-color">Ethereum</td>
+                                    <td>3,23,000.00</td>
+                                    <td class="green">+4.19</td>
+                                    <td>1645470</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span> ETH</span>
+                                    </td>
+                                    <td class="grey-color">Ethereum</td>
+                                    <td>3,23,000.00</td>
+                                    <td class="green">+4.19</td>
+                                    <td>1645470</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span> ETH</span>
+                                    </td>
+                                    <td class="grey-color">Ethereum</td>
+                                    <td>3,23,000.00</td>
+                                    <td class="green">+4.19</td>
+                                    <td>1645470</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span> ETH</span>
+                                    </td>
+                                    <td class="grey-color">Ethereum</td>
+                                    <td>3,23,000.00</td>
+                                    <td class="green">+4.19</td>
+                                    <td>1645470</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span> ETH</span>
+                                    </td>
+                                    <td class="grey-color">Ethereum</td>
+                                    <td>3,23,000.00</td>
+                                    <td class="green">+4.19</td>
+                                    <td>1645470</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span> ETH</span>
+                                    </td>
+                                    <td class="grey-color">Ethereum</td>
+                                    <td>3,23,000.00</td>
+                                    <td class="green">+4.19</td>
+                                    <td>1645470</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="tab-content" id="btc">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Coin</th>
+                                    <th>Coin Name</th>
+                                    <th>Price (BTC)</th>
+                                    <th>Change</th>
+                                    <th>Volume</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span> ETH</span>
+                                    </td>
+                                    <td class="grey-color">Ethereum</td>
+                                    <td>0.031 BTC</td>
+                                    <td class="green">+1.12</td>
+                                    <td>12450</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span>USDT</span>
+                                    </td>
+                                    <td class="grey-color">Tether</td>
+                                    <td>0.000028 BTC</td>
+                                    <td class="green">+0.19</td>
+                                    <td>88321</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="tab-content" id="usdt">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Coin</th>
+                                    <th>Coin Name</th>
+                                    <th>Price (USDT)</th>
+                                    <th>Change</th>
+                                    <th>Volume</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon"><span> BTC</span>
+                                    </td>
+                                    <td class="grey-color">Bitcoin</td>
+                                    <td>61,000.00</td>
+                                    <td class="green">+2.01</td>
+                                    <td>104000</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="images/home-banner/btc.png" class="icon">
+                                        <span>ETH</span>
+                                    </td>
+                                    <td class="grey-color">Ethereum</td>
+                                    <td>3,420.00</td>
+                                    <td class="green">+1.45</td>
+                                    <td>58000</td>
+                                    <td><button class="buy-btn">Buy</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- banner sec end -->
+
+    <!-- Served Customer section -->
+    <div class="home_cus_sec1 d-block w-100">
+        <div class="custom_container">
+            <div class="home_cus_sec1_data">
+                <div class="home_cus_sec1_listing row justify-content-center">
+
+                    <div class="content_sec1_box col-12 col-md-6 col-lg-4">
+                        <div class="home_cus_sec1_single_list">
+                            <div class="d-flex align-items-end gap-2">
+                                <strong> 2.27 M+ </strong>
+                                <p class="mb-0"> Customers served</p>
+                            </div>
+                            <img src="images/customerServedSec/customers-served-icon.svg" alt="">
+                        </div>
+                    </div>
+                    <div class="content_sec1_box col-12 col-md-6 col-lg-4 mt-3 mt-sm-4 mt-md-0">
+                        <div class="home_cus_sec1_single_list ">
+                            <div class="d-flex align-items-end gap-2">
+                                <p class="mb-0">Since</p>
+                                <strong> 2013 </strong>
+                                <p class="mb-0">Serving India</p>
+                            </div>
+                            <img src="images/customerServedSec/serving-icon.svg" alt="">
+                        </div>
+                    </div>
+
+                    <div class="content_sec1_box col-12 col-md-6 col-lg-4 mt-3 mt-sm-4 mt-lg-0">
+
+                        <div class="home_cus_sec1_single_list">
+                            <div class="d-flex align-items-end gap-2">
+                                <strong>97.77 M+ </strong>
+                                <p class="mb-0">Orders Processed</p>
+                            </div>
+                            <img src="images/customerServedSec/order-processed-icon.svg" alt="">
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Served Customer section ends -->
+
+    <!-- sec 2  html start-->
+    <div class="home_cus_sec2 d-inline-block w-100">
+        <div class="custom_container">
+            <div class="home_cus_sec2_data d-flex w-100 flex-column">
+                <div class="home_cus_sec2_listing">
+                    <div class="home_cus_sec2_single_list">
+                        <img src="images/industry_leadingSec/industry-icon.101db8b8.svg" width="60" height="60"
+                            alt="fiu">
+                        <strong> Industry leading API</strong>
+                        <p>We give you the freedom to access real-time market data, while our trading API lets you
+                            develop
+                            secure, programmatic trading bot.</p>
+                    </div>
+                    <div class="home_cus_sec2_single_list">
+                        <img src="images/industry_leadingSec/trusted-icon.d5cad4c9.svg" width="60" height="60"
+                            alt="fiu">
+                        <strong>Trusted brand </strong>
+                        <p> We have been serving the Indian crypto industry since 2013 and have been voted as the
+                            trusted
+                            crypto exchange in India.</p>
+                    </div>
+                    <div class="home_cus_sec2_single_list">
+                        <img src="images/industry_leadingSec/lowfees-icon.b077c1eb.svg" width="60" height="60"
+                            alt="fiu">
+                        <strong>Low Fees</strong>
+                        <p>Enjoy the most competitive fees in the industry - we offer dynamic fees for higher volume,
+                            market
+                            makers & sub-brokers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- sec2 html end -->
+
+
+    <!-- sec 3 html start -->
+    <section class="home_cust_sec3 d-block w-100">
+        <div class="custom_container">
+            <h3 class="text-center">Multiple Ways to Buy Crypto</h3>
+
+            <!-- Tab Navigation -->
+            <ul class="nav nav-tabs justify-content-center" id="buyCryptoTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="bank-tab" data-bs-toggle="tab" data-bs-target="#bank"
+                        type="button" role="tab">INR Deposit</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="card-tab" data-bs-toggle="tab" data-bs-target="#card" type="button"
+                        role="tab">Instant</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="upi-tab" data-bs-toggle="tab" data-bs-target="#upi" type="button"
+                        role="tab">Exchange</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="p2p-tab" data-bs-toggle="tab" data-bs-target="#p2p" type="button"
+                        role="tab">SBP</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="deposit-tab" data-bs-toggle="tab" data-bs-target="#deposit"
+                        type="button" role="tab">Refer and Earn</button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="buyCryptoTabContent">
+                <div class="tab-pane fade show active" id="bank" role="tabpanel">
+                    <img src="images/CustomSec3/slide1.webp" alt="slide1" width="100%">
+
+                </div>
+                <div class="tab-pane fade" id="card" role="tabpanel">
+                    <img src="images/CustomSec3/slide2.webp" alt="slide2" width="100%">
+                </div>
+                <div class="tab-pane fade" id="upi" role="tabpanel">
+                    <img src="images/CustomSec3/slide3.webp" alt="slide3" width="100%">
+                </div>
+                <div class="tab-pane fade" id="p2p" role="tabpanel">
+                    <img src="images/CustomSec3/slide4.webp" alt="slide 4" width="100%">
+                </div>
+                <div class="tab-pane fade" id="deposit" role="tabpanel">
+                    <img src="images/CustomSec3/slide5.webp" alt="" width="100%">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- sec3 html end -->
+
+
+    <!-- sec4 html start -->
+    <div class="home_cus_sec4 d-inline-block w-100">
+        <div class="custom_container">
+            <div class="cust_sec4_heading">
+                <h3>Multiple Ways to Buy Crypto</h3>
+                <a href="">Get Started</a>
+            </div>
+            <div class="home_cus_sec4_data d-flex w-100 flex-column">
+                <div class="home_cus_sec4_listing">
+                    <div class="home_cus_sec4_single_list">
+                        <img src="images/custSec4/register-icon.21e15861.svg" width="60" height="60" alt="fiu">
+                        <strong>Register</strong>
+                        <p> Sign Up with your mobile number.</p>
+                        <div class="spot"></div>
+                    </div>
+                    <div class="home_cus_sec4_single_list">
+                        <img src="images/custSec4/fund-icon-01.2b2a4b63.svg" width="60" height="60" alt="fiu">
+                        <strong> Fund </strong>
+                        <p> Add funds from your bank account.</p>
+                        <div class="spot"></div>
+
+                    </div>
+                    <div class="home_cus_sec4_single_list">
+                        <img src="images/custSec4/trade-icon.7b40e7bf.svg" width="60" height="60" alt="fiu">
+                        <strong>Trade</strong>
+                        <p>
+                            Buy, sell and transfer Bitcoin, Ether and 100+ Cryptocurrency assets.
+                        </p>
+                        <div class="spot"></div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- sec4 htnl end -->
+
+
+
+
+    <!-- sec 5 html start -->
+    <div class="home_cus_sec5 d-inline-block w-100">
+        <div class="custom_container">
+            <div class="cust_sec5_heading">
+                <h3>Start your Bitcoin journey in cryptocurrency trading</h3>
+            </div>
+            <div class="home_cus_sec5_data d-flex w-100 flex-column">
+                <div class="home_cus_sec5_listing">
+                    <a class="home_cus_sec5_single_list">
+                        <img src="images/CustSec5/university-icon.9e19ec03.svg" width="60" height="60" alt="fiu">
+                        <strong> University</strong>
+                        <p> Help build the future of technology. Start your new career at Unocoin.</p>
+
+                    </a>
+                    <a class="home_cus_sec5_single_list">
+                        <img src="images/CustSec5/news-icon.f138db72.svg" width="60" height="60" alt="fiu">
+                        <strong> News </strong>
+                        <p>News and Updates of the India leading Bitcoin Trading Exchange</p>
+
+
+                    </a>
+                    <a class="home_cus_sec5_single_list">
+                        <img src="images/CustSec5/blog-icon.0ae70de3.svg" width="60" height="60" alt="fiu">
+                        <strong>Blog</strong>
+                        <p>
+                            Blogs on all the things you need to know on Crypto.
+                        </p>
+
+                    </a>
+                </div>
+            </div>
+            <div class="cust_sec5_heading mt-4 mt-lg-5">
+                <h3 class="mb-3">Trade Anywhere Anytime.</h3>
+                <p>Compatible with multiple devices, start trading with safety and convenience.</p>
+            </div>
+            <div class="home_cus_sec5_data2">
+                <img src="images/CustSec5/start-journey.webp" class="w-100" alt="journey">
+                <div class="app_download_box">
+                    <div class="download_btns">
+                        <a href="">
+                            <span><img src="images/CustSec5/apple.53f04a0e.svg" alt="download btn"></span>
+                            App Store
+                        </a>
+                        <a href="">
+                            <span><img src="images/CustSec5/android.e9126990.svg" alt=" download btn"></span>
+                            Android
+                        </a>
+                        <a href="">
+                            <span><img src="images/CustSec5/iMac.1c98919e.svg" alt="download btn"></span>
+                            Sign In
+                        </a>
+
+                    </div>
+                    <div class="scan_code">
+                        <img src="images/CustSec5/qrCode.3ccd5aa1.svg" alt="scan btn">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- sec 5 html ends -->
+
+
+    <!-- blog sec sart -->
+    <div class="home_cus_sec6 d-inline-block w-100">
+        <div class="custom_container">
+            <div class="cust_sec6_heading">
+                <h3>Blog</h3>
+            </div>
+            <div class="home_cus_sec6_data d-flex w-100 flex-column">
+                <div class="home_cus_sec6_listing">
+                    <a class="home_cus_sec6_single_list d-flex flex-column justify-content-between">
+                        <div>
+                            <img src="images/BlogSec/image.png" width="100%" height="100%" alt="blog img">
+                            <strong>Bitcoin ETFs in 2025 A Catalyst for Institutional Crypto</strong>
+                            <p>
+                                The landscape of cryptocurrency investment is evolving rapidly, and at the center of
+                                this transformation is the rise of Bitcoin Exchange Traded Funds ETFs. In 2025, Bitcoin
+                                ETFs are not just a financial innovation they are a gateway that accelerating
+                                institutional adoption and legitimizing crypto in the eyes of traditional finance.
+                            </p>
+
+                        </div>
+                        <div class="blog_footer d-flex gap-2">
+                            <img src="images/BlogSec/logo-new.1602632c.svg" alt="logo" width="50px">
+                            <div class="date_box d-flex flex-column gap-1">
+                                <b>Unocoin Growth</b>
+                                <span>4 MIN · May 14, 2025</span>
+                            </div>
+                        </div>
+
+                    </a>
+                    <a class="home_cus_sec6_single_list d-flex flex-column justify-content-between">
+                        <div>
+                            <img src="images/BlogSec/AIs-Role-in-Blockchain-Evolution-1536x736.png" width="100%"
+                                height="100%" alt="blog img">
+
+
+                            <strong>Smart Contracts Get Smarter Exploring AI Impact on Blockchain</strong>
+                            <p>In the ever evolving world of technology, two innovations are reshaping industries at
+                                lightning speed blockchain and artificial intelligence. While both have individually
+                                revolutionized finance, supply chains, and digital interactions, their intersection
+                                opens up
+                                a new frontier of possibilities. One of the most exciting developments is the fusion of
+                                AI
+                                with smart contracts creating intelligent, automated systems with the potential to
+                                redefine
+                                trust and decision-making in digital ecosystems.</p>
+                        </div>
+                        <div class="blog_footer d-flex gap-2">
+                            <img src="images/BlogSec/logo-new.1602632c.svg" alt="logo" width="50px">
+                            <div class="date_box d-flex flex-column gap-1">
+                                <b>Unocoin Growth</b>
+                                <span>4 MIN · May 14, 2025</span>
+                            </div>
+                        </div>
+
+                    </a>
+                    <a class="home_cus_sec6_single_list d-flex flex-column justify-content-between">
+                        <div>
+                            <img src="images/BlogSec/Stablecoins-Bridging-Traditional-Finance-and-the-Crypto-Economy.png"
+                                width="100%" height="100%" alt="blog img">
+                            <strong>Stablecoins Bridging Traditional Finance and the Crypto Economy</strong>
+                            <p>
+                                Stablecoins have emerged as one of the most transformative innovations in the digital
+                                asset ecosystem. Designed to minimize price volatility by being pegged to stable assets
+                                like fiat currencies e.g., USD, EUR or commodities e.g., gold, stablecoins serve as a
+                                bridge between the traditional financial system and the rapidly evolving world of
+                                cryptocurrencies.
+                            </p>
+                        </div>
+                        <div class="blog_footer d-flex gap-2">
+                            <img src="images/BlogSec/logo-new.1602632c.svg" alt="logo" width="50px">
+                            <div class="date_box d-flex flex-column gap-1">
+                                <b>Unocoin Growth</b>
+                                <span>1 MIN · May 14, 2025</span>
+                            </div>
+                        </div>
+
+                    </a>
+                    <a class="home_cus_sec6_single_list d-flex flex-column justify-content-between">
+                        <div>
+                            <img src="images/BlogSec/Crypto-Regulations-in-India-Key-Insights-for-2025.jpg" width="100%"
+                                height="100%" alt="blog img">
+                            <strong>Navigating Crypto Regulations in India 2025 Updated</strong>
+                            <p>
+                                The crypto landscape in India has undergone a seismic shift over the past few years.
+                                From uncertainty and crackdowns to cautious optimism and Crypto regulatory frameworks.
+                                This year marks a pivotal year for digital assets in the country. As Indias crypto
+                                industry matures. understanding the current regulatory environment is essential for
+                                investors, traders and businesses. At Unocoin we aim to break down these developments
+                                and help you navigate them with confidence.
+                            </p>
+                        </div>
+                        <div class="blog_footer d-flex gap-2">
+                            <img src="images/BlogSec/logo-new.1602632c.svg" alt="logo" width="50px">
+                            <div class="date_box d-flex flex-column gap-1">
+                                <b>Unocoin Growth</b>
+                                <span>4 MIN · April 4, 2025</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+    <!-- blog sec end -->
+
+    <!-- START OF RESPONSIVE FAQ SECTION -->
+    <div class="cust_home_sec8 d-block w-100">
+        <div class="custom_container">
+            <div class="cust_sec8_heading">
+                <h3>FAQ</h3>
+            </div>
+
+            <div class="tab-container">
+
+                <!-- DESKTOP VIEW -->
+                <div class="desktop-view">
+                    <div class="tab-menu">
+                        <button class="tab-button single_faq active" onclick="showTab(event, 'faq1')">
+                            How to
+                            Register? <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <button class="tab-button single_faq" onclick="showTab(event, 'faq2')">How to get
+                            Verified? <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <button class="tab-button single_faq" onclick="showTab(event, 'faq3')">How to Deposit
+                            INR? <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <button class="tab-button single_faq" onclick="showTab(event, 'faq4')">How to Withdraw
+                            INR? <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <button class="tab-button single_faq" onclick="showTab(event, 'faq5')">How to Buy BTC/ETH/USDT
+                            on
+                            Unocoin.com? <span><img src="images/customSec7/question.3a3a2692.svg"
+                                    alt=""></span></button>
+                        <button class="tab-button single_faq" onclick="showTab(event, 'faq6')">How to Sell BTC/ETH/USDT
+                            on
+                            Unocoin.com? <span><img src="images/customSec7/question.3a3a2692.svg"
+                                    alt=""></span></button>
+                    </div>
+                    <div class="tab-content">
+                        <div id="faq1" class="active">
+                            <ol>
+                                <li>Go to <a href="https://www.unocoin.com">unocoin.com</a> and click "Get Started".
+                                </li>
+                                <li>Register with your Mobile Number and Password of your choice. Password must be
+                                    minimum of 8
+                                    characters and maximum of 15 with mandatorily 1 capital and 1 small letter, 1
+                                    numerical and
+                                    1 special character. Then, hit Submit button.</li>
+                                <li>Enter the OTP that’s sent to your registered Mobile Number.</li>
+                                <li>Once successfully submitted, you will be redirected to Profile Setup Page.</li>
+                            </ol>
+                        </div>
+                        <div id="faq2">
+                            <ol>
+                                <li>After your registration process is complete you will be redirected to profile setup
+                                    page.
+                                </li>
+                                <li>Here, you will be asked to enter your selfie,Email id, PAN Details, E-Aadhaar/DL
+                                    Details and
+                                    Bank documents.</li>
+                                <li>Once you have entered and uploaded all the required information, hit Submit to get
+                                    verified.
+                                </li>
+                            </ol>
+                            <p><strong>Note: </strong> Verification of your account will be completed within two working
+                                days. A
+                                confirmation SMS will be sent to your registered mobile number.</p>
+                        </div>
+                        <div id="faq3">
+                            <ol>
+                                <li>To Deposit INR, on the dashboard at the left panel and select Wallets page.</li>
+                                <li>Click on Deposit to open the page where you would be requested to enter the INR
+                                    Amount you
+                                    wish to deposit.</li>
+                                <li>After submitting the intended amount, please transfer the INR Amount to Unocoin’s
+                                    Account
+                                    listed in the deposit page.</li>
+                                <li>Update the Transaction Reference Number provided by your bank on the INR Wallet
+                                    page.</li>
+                                <li>Once submitted, our Operations Team will verify the reference number and approve the
+                                    Deposit.</li>
+                            </ol>
+                        </div>
+                        <div id="faq4">
+                            <ol>
+                                <li>To Withdraw INR, on the dashboard at the left panel and select Wallets page.</li>
+                                <li>Click INR withdrawal enter the amount of INR you want to withdraw to your bank
+                                    account.</li>
+                                <li>Review your Bank Details and click Withdraw.</li>
+                            </ol>
+                        </div>
+                        <div id="faq5">
+                            <ol>
+                                <li>On dashboard left panel select the crypto and hit on buy option.</li>
+                                <li>Enter the amount of bitcoin/ether/tether you want to buy or INR equivalent amount of
+                                    bitcoin/ether/tether you want to buy.</li>
+                                <li>Confirm your order and select BUY BITCOIN/ETHER/TETHER. </li>
+                            </ol>
+                        </div>
+                        <div id="faq6">
+                            <ol>
+                                <li>On dashboard left panel select the crypto and hit on sell option.</li>
+                                <li>Enter the amount of bitcoin/ether/tether you want to sell or INR equivalent amount
+                                    of
+                                    bitcoin/ether/tether you want to sell.</li>
+                                <li>Confirm your order and select SELL BITCOIN/ETHER/TETHER.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOBILE VIEW -->
+                <div class="mobile-view">
+                    <div class="accordion-item">
+                        <button class="accordion-button single_faq active" onclick="toggleAccordion(this)">
+                            <b class="flex-grow-1">
+                                How to
+                                Register?
+                            </b>
+                            <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <div class="accordion-content active">
+                            <ol>
+                                <li>Go to <a href="https://www.unocoin.com">unocoin.com</a> and click "Get Started".
+                                </li>
+                                <li>Register with your Mobile Number and Password. Password must include capital & small
+                                    letters, a number and a special character.</li>
+                                <li>Enter the OTP sent to your mobile.</li>
+                                <li>You’ll be redirected to the profile setup page.</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-button single_faq" onclick="toggleAccordion(this)">
+                            <b class="flex-grow-1">How to get
+                                Verified?</b>
+                            <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>After registration, go to the KYC/Profile setup page.</li>
+                                <li>Upload your selfie, Email, PAN, E-Aadhaar/DL, and Bank details.</li>
+                                <li>Submit to get verified.</li>
+                            </ol>
+                            <p><strong>Note:</strong> Verification may take up to 2 working days. You’ll receive SMS
+                                confirmation.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-button single_faq" onclick="toggleAccordion(this)">
+                            <b class="flex-grow-1"> How to Deposit
+                                INR?</b>
+                            <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>Go to Wallets from left panel.</li>
+                                <li>Click Deposit and enter the INR amount.</li>
+                                <li>Transfer funds to Unocoin’s account as shown.</li>
+                                <li>Update Transaction Reference Number and submit.</li>
+                                <li>Team will verify and approve your deposit.</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-button single_faq" onclick="toggleAccordion(this)">
+                            <b class="flex-grow-1">How to Withdraw
+                                INR?</b>
+                            <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>Go to Wallets from left panel and click INR Withdraw.</li>
+                                <li>Enter the INR amount.</li>
+                                <li>Review your bank details and click Withdraw.</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-button single_faq" onclick="toggleAccordion(this)">
+                            <b class="flex-grow-1">How to Buy BTC/ETH/USDT on Unocoin.com?</b>
+                            <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>Select crypto from left panel and click Buy.</li>
+                                <li>Enter amount of crypto or INR equivalent.</li>
+                                <li>Confirm and click BUY BITCOIN/ETHER/TETHER.</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-button single_faq" onclick="toggleAccordion(this)">
+                            <b class="flex-grow-1">How to Sell BTC/ETH/USDT on Unocoin.com?</b>
+                            <span><img src="images/customSec7/question.3a3a2692.svg" alt=""></span></button>
+                        <div class="accordion-content">
+                            <ol>
+                                <li>Select crypto from left panel and click Sell.</li>
+                                <li>Enter amount of crypto or INR equivalent.</li>
+                                <li>Confirm and click SELL BITCOIN/ETHER/TETHER.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- END OF RESPONSIVE FAQ SECTION -->
+
+
+    <!-- cust_sec9  section -->
+
+    <div class="cust_sec9 d-block w-100">
+        <div class="custom_container">
+            <div class="cust_sec9_content row align-items-center gap-4 gap-md-5 gap-lg-0">
+                <div class="cust_sec9_content_inner col-12 col-lg-6">
+                    <h2>
+                        Buy & Sell Bitcoin & Cryptocurrency on the go
+                    </h2>
+                    <p>
+
+                        Join over 2 million users on Unocoin, India’s most trusted Bitcoin exchange. Start trading today
+                        and grow your cryptocurrency portfolio effortlessly!
+                    </p>
+                    <div class="sec9_app_download_buttons">
+                        <a target="_blank"> <img src="images/section9/google-play.cec09b42.svg" alt="icon"> Get it on
+                            <br>
+                            Google Play</a>
+                        <a target="_blank"> <img src="images/section9/app-store.4cc8ba87.svg" alt="icon">
+                            Download on the <br>
+                            App Store
+                        </a>
+                        <a target="_blank" class="qrcode_link"> <img class="qrcode"
+                                src="images/section9/qrCode.3ccd5aa1 (1).svg" alt="icon"> </a>
+                    </div>
+                    <div class="cust_sec9_input_group d-flex gap-2 gap-sm-3">
+                        <input type="text" placeholder="Enter mobile number" />
+                        <button>Get Started</button>
+                    </div>
+                </div>
+                <div class="fugure_sec col-lg-6">
+                    <div class="video_sec">
+                        <svg viewBox="0 0 927 1075" xmlns="http://www.w3.org/2000/svg">
+                            <g>
+                                <path id="path1" opacity="0.2"
+                                    d="M25.1933 595.783C6.10353 760.755 155.691 888.308 225.92 1037.7C284.453 1162.21 295.807 1318.83 403.616 1400.75C510.134 1481.7 655.042 1459.79 787.095 1464.15C908.075 1468.14 1023.35 1455.18 1140.86 1425.09C1287.18 1387.62 1453.1 1380.35 1556.78 1267.05C1666.57 1147.09 1742.1 967.911 1706.74 806.736C1671.66 646.869 1489.44 582.106 1380.42 463.237C1293 367.926 1245.71 230.144 1129.47 177.332C1012.9 124.365 882.491 173.561 755.306 179.216C607.367 185.793 451.014 139.265 321.319 213.262C180.245 293.753 44.3574 430.165 25.1933 595.783Z"
+                                    fill="url(#paint1_linear)"></path>
+                                <path id="path2" opacity="0.75"
+                                    d="M72.6746 263.17C53.5849 428.143 203.172 555.695 273.401 705.085C331.934 829.594 343.288 986.214 451.097 1068.14C557.615 1149.09 702.523 1127.18 834.576 1131.54C955.556 1135.53 1070.84 1122.57 1188.34 1092.48C1334.66 1055.01 1500.58 1047.74 1604.26 934.442C1714.05 814.474 1789.58 635.299 1754.22 474.123C1719.14 314.257 1536.92 249.493 1427.9 130.625C1340.49 35.3142 1293.19 -102.468 1176.95 -155.28C1060.38 -208.247 929.972 -159.051 802.787 -153.397C654.848 -146.819 498.495 -193.348 368.801 -119.35C227.726 -38.8593 91.8388 97.553 72.6746 263.17Z"
+                                    fill="url(#paint2_linear)"></path>
+                                <path id="path3" opacity="0.2"
+                                    d="M181.169 1326.88C281.469 1459.04 476.583 1439.47 630.013 1494.31C757.89 1540.01 874.198 1643.64 1007.91 1622.38C1140.02 1601.37 1228.55 1478.35 1326.02 1383.64C1415.32 1296.87 1488.83 1202.2 1552.1 1093.63C1630.89 958.427 1744.56 830.317 1740.47 672.457C1736.14 505.307 1666.4 321.179 1529.77 232.081C1394.25 143.705 1219.17 232.369 1059.07 228.102C930.699 224.68 801.694 161.153 682.064 209.484C562.085 257.955 502.781 389.754 415.706 488.019C314.422 602.319 170.435 684.863 128.773 833.876C83.4556 995.965 80.4768 1194.21 181.169 1326.88Z"
+                                    fill="url(#paint3_linear)"></path>
+                            </g>
+                            <defs>
+                                <linearGradient id="paint1_linear" x1="1698.13" y1="1015.74" x2="853.038" y2="50.9431"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3DBFB8"></stop>
+                                    <stop offset="1" stop-color="#DFF1F2" stop-opacity="0.11"></stop>
+                                </linearGradient>
+                                <linearGradient id="paint2_linear" x1="1745.61" y1="683.132" x2="900.52" y2="-281.669"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3DBFB8"></stop>
+                                    <stop offset="1" stop-color="#DFF1F2" stop-opacity="0.11"></stop>
+                                </linearGradient>
+                                <linearGradient id="paint3_linear" x1="1667.99" y1="387.971" x2="400.091" y2="285.701"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3DBFB8"></stop>
+                                    <stop offset="1" stop-color="#DFF1F2" stop-opacity="0.11"></stop>
+                                </linearGradient>
+                                <clipPath id="clip0">
+                                    <rect width="927" height="1075" fill="white"></rect>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </div>
+
+
+                    <img class="gif" src="images/section9/mobileApp (1).gif" alt="gif">
+                </div>
+
+
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- cust_sec9  section  end-->
+
+
+    <!-- sec 7 html start -->
+    <div class="home_cus_sec7 d-inline-block w-100">
+        <div class="custom_container">
+            <div class="cust_sec7_heading">
+                <h3>Why are people choosing Unocoin exchange in India?</h3>
+            </div>
+            <div class="home_cus_sec7_data d-flex w-100 flex-column">
+                <div class="home_cus_sec7_listing">
+                    <a class="home_cus_sec7_single_list">
+                        <img src="images/CustSec6/heart-icon.8abaaea9.svg" width="60" height="60" alt="fiu">
+                        <strong> Unocoin is trusted</strong>
+                        <p>We are early industry pioneers and have been around since 2013, successfully processed more
+                            than
+                            3000 Crore Rupees worth of transactions and have happy customers all around India.</p>
+
+                    </a>
+                    <a class="home_cus_sec7_single_list">
+                        <img src="images/CustSec6/lock-icon.30fa2a93.svg" width="60" height="60" alt="fiu">
+                        <strong> Built for you</strong>
+                        <p>
+                            People love our easy-to-use user interface and the customer support we provide in many
+                            different
+                            languages. We make your cryptocurrency experience best in class.
+                        </p>
+
+
+                    </a>
+                    <a class="home_cus_sec7_single_list">
+                        <img src="images/CustSec6/global-icon.9084472d.svg" width="60" height="60" alt="fiu">
+                        <strong> Global expertise</strong>
+                        <p>
+                            Our expert team has worked all over the world for top tech and finance companies such as
+                            Google,
+                            Amazon, Morgan Stanley and Barclays. Plus we’re backed by some of the world's top investors.
+                        </p>
+
+                    </a>
+                    <a class="home_cus_sec7_single_list">
+                        <img src="images/CustSec6/gear-icon.f1dc23c0.svg" width="60" height="60" alt="fiu">
+                        <strong> Unocoin is secure</strong>
+                        <p>
+                            When we say your money is safe, we really mean it. We’ve built some of the world’s most
+                            sophisticated Crypto security systems to provide you peace of mind.
+                        </p>
+
+                    </a>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+    <!-- sec7 html end -->
+
+
+    <!-- testimonial -->
+     
+    <div class="testimonial_home_sec">
+        <div class="custom_container">
+            <h2>Testimonials</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial_outer">
+                    <div class="testimonial">
+                        <h3>Prakyath</h3>
+                        <p>
+                            I use Unocoin whenever I need to do a crypto transaction. I am impressed by this platform
+                            for its ease of use and transparency. From buying to storing to sending - everything is
+                            just one button click away. Unocoin would be the best website for you to get started
+                            with if you are investing in crypto for the first time. Unocoin is easy and
+                            beginner-friendly with simple KYC and net banking integration. Everything happens like a
+                            breeze. Kudos to Unocoin.
+                        </p>
+                        <img src="images/testimonial/Jack_Doe.png" alt="Barry Silbert">
+                    </div>
+                </div>
+                <div class="testimonial_outer">
+                    <div class="testimonial">
+                        <h3>Manjunath M</h3>
+                        <p>
+                            I have been a customer of Unocoin since 5 years and my biggest worry was when to buy
+                            bitcoin. Then I identified a solution called Systematic Buying Plan and this has now
+                            become simple as I can at least average its cost.
+                        </p>
+                        <img src="images/testimonial/John_Doe.png" alt="Tim Draper">
+                    </div>
+                </div>
+                <div class="testimonial_outer">
+                    <div class="testimonial">
+                        <h3>Ajay Gupta</h3>
+                        <p>
+                            I love Unocoin platform where it allows me to pay my utility bills like mobile phone and
+                            DTH using bitcoin. I am excited and looking forward to when I can also start paying my
+                            gas, insurance and electricity bills as well.
+                        </p>
+                        <img src="images/testimonial/Michael_Doe.png" alt="Prakyath">
+                    </div>
+                </div>
+                <!--  -->
+                <div class="testimonial_outer">
+                    <div class="testimonial">
+                        <h3>Barry Silbert</h3>
+                        <p>
+                            I believe that Unocoin has the potential to become the leading bitcoin company in India
+                                for buying, selling and storing bitcoin, as well as merchant processing
+                        </p>
+                        <img src="images/testimonial/Barry_Silbert.png" alt="Prakyath">
+                    </div>
+                </div>
+                <div class="testimonial_outer">
+                    <div class="testimonial">
+                        <h3>Tim Draper</h3>
+                        <p>
+                            We were delighted to hear the verdict by the Indian Supreme Court, and we had been
+                                tracking Unocoin, the leader in India for Bitcoin for years. We are so thrilled that the
+                                stars aligned and we could finally back Unocoin. Every Indian should have a Bitcoin
+                                account with Unocoin. It is a great way to do business in a currency that doesn’t
+                                devalue over time
+                        </p>
+                        <img src="images/testimonial/Tim_Draper.png" alt="Prakyath">
+                    </div>
+                </div>
+               
+
+            </div>
+        </div>
+    </div>
+
+    <!-- testimonial html end -->
+
+    <!-- footer section -->
+    <section class="footer-section">
+        <div class="footer_inner">
+            <div class="custom_container">
+                <div class="footer_head">
+                    <h3>Start cryptocurrency trading now</h3>
+                    <p>Join 2+ million people on Unocoin to trade with India’s trusted crypto exchange</p>
+                    <a href="">Get Started</a>
+                </div>
+                <div class="footer_main">
+                    <div class="footer-data-box">
+
+                        <div class="footer-data-box-detail">
+                            <div class="footer-detail-box-two">
+                                <div class="footer-detail-box-heading accordion modtitle">
+                                    <h3 class="footer-collapse-icons"> Contact Us</h3>
+                                </div>
+                                <div class="modcontent panel">
+                                    <ul class="footer-detail-box-content-list">
+                                        <li> <img src="images/footer/phone.360eccbc.svg" width="20px" alt="phone"><a
+                                                href="tel:7788 978910"> 7788 978910</a></li>
+                                        <li><a>(9:30 am – 6:30 pm, Mon – Sat)</a></li>
+                                        <li> <img src="images/footer/mail.117511ea.svg" width="20px" alt="mail"><a
+                                                href="mailto:support@unocoin.com"> support@unocoin.com</a></li>
+                                        <li>
+                                            <div class="socia_links">
+                                                <a href=""><img src="images/footer/FacebookEm.cfabaa90.svg"
+                                                        alt="socila icon"></a>
+                                                <a href=""><img src="images/footer/LinkedinEm.082dcdde.svg"
+                                                        alt="socila icon"></a>
+                                                <a href=""><img src="images/footer/TwitterEm.0b2d917b.svg"
+                                                        alt="socila icon"></a>
+                                                <a href=""><img src="images/footer/YoutubeEm.9cc8dea6.svg"
+                                                        alt="socila icon"></a>
+                                                <a href=""><img src="images/footer/instagram.421f5400.svg"
+                                                        alt="socila icon"></a>
+                                                <a href=""><img src="images/footer/TelegramEm.e4e7df99.svg"
+                                                        alt="socila icon"></a>
+                                            </div>
+                                        </li>
+                                        <li><a href="" class="login_footer_btn">Log In</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer-data-box-detail">
+                            <div class="footer-detail-box-two">
+                                <div class="footer-detail-box-heading accordion modtitle">
+                                    <h3 class="footer-collapse-icons">Products</h3>
+                                </div>
+                                <div class="modcontent panel">
+                                    <ul class="footer-detail-box-content-list">
+                                        <li><a href=""> Instant Buy & Sell</a></li>
+                                        <li><a href=""> SBP</a></li>
+
+                                        <li><a href=""> Exchange</a></li>
+
+                                        <li><a href=""> Crypto Basket</a></li>
+
+                                        <li><a href=""> Sub Broker</a></li>
+
+                                        <li><a href=""> Coin Listings</a></li>
+
+                                        <li><a href=""> Coin Info</a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer-data-box-detail">
+                            <div class="footer-detail-box-two">
+                                <div class="footer-detail-box-heading accordion modtitle">
+                                    <h3 class="footer-collapse-icons">Policies</h3>
+                                </div>
+                                <div class="modcontent panel">
+                                    <ul class="footer-detail-box-content-list">
+                                        <li><a href=""> Privacy Policy</a></li>
+                                        <li><a href="">KYC</a></li>
+
+                                        <li><a href="">Cookie Statement</a></li>
+
+                                        <li><a href=""> Risk Warning</a></li>
+
+                                        <li><a href="">Terms Of Use</a></li>
+
+                                        <li><a href=""> Coupons</a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer-data-box-detail">
+                            <div class="footer-detail-box-two">
+                                <div class="footer-detail-box-heading accordion modtitle">
+                                    <h3 class="footer-collapse-icons">Company</h3>
+                                </div>
+                                <div class="modcontent panel">
+                                    <ul class="footer-detail-box-content-list">
+                                        <li><a href=""> About us</a></li>
+                                        <li><a href=""> Blog</a></li>
+
+                                        <li><a href="">Fee Structure</a></li>
+
+                                        <li><a href=""> Newsroom</a></li>
+
+                                        <li><a href="">Venture</a></li>
+
+                                        <li><a href=""> Proof of Reserve</a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer-data-box-detail">
+                            <div class="footer-detail-box-two">
+                                <div class="footer-detail-box-heading accordion modtitle">
+                                    <h3 class="footer-collapse-icons"> Additionals</h3>
+                                </div>
+                                <div class="modcontent panel">
+                                    <ul class="footer-detail-box-content-list">
+                                        <li><a href="">FAQ's</a></li>
+                                        <li><a href="">Knowledge Base</a></li>
+
+                                        <li><a href="">Trading Guide</a></li>
+
+                                        <li><a href="">API Documentation</a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_bottom">
+                    <div class="logo_footer">
+                        <img src="images/footer/logo_light.webp" alt="footer logo">
+                    </div>
+                    <div class="copy_write">
+                        <p>© 2025 Unocoin Technologies Private Limited. All Rights Reserved</p>
+                        <p><a href=""></a>Terms of Use</p>
+                    </div>
+                    <div class="footer_app_btns">
+                        <a href=""> <img src="images/footer/google-play-white.6bfd7563.svg" alt="APP ICON">Google
+                            Play</a>
+                        <a href=""> <img src="images/footer/app-store-white.a88a17dc.svg" alt="APP ICON">App Store </a>
+
+                    </div>
+                </div>
+                <div class="footer_bottom_caption">
+                    Disclaimer: Crypto products are unregulated and can be highly risky. There may be no regulatory
+                    recourse
+                    for any loss from such transactions.
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- footer section -->
+
+    <!-- footer script -->
+    <script>
+        var acc = document.getElementsByClassName("accordion");
+        var i;
+
+        for (i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                var panel = this.nextElementSibling;
+                if (panel.style.display === "block") {
+                    panel.style.display = "none";
+                } else {
+                    panel.style.display = "block";
+                }
+            });
+        }
+    </script>
+    <!-- footer script end -->
+
+
+    <!-- banner tabs -->
+    <script>
+        const tabButtons = document.querySelectorAll('.banner_sec .tab-btn');
+        const tabContents = document.querySelectorAll('.banner_sec .tab-content');
+
+        tabButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active classes
+                tabButtons.forEach(b => b.classList.remove('active'));
+                tabContents.forEach(c => c.classList.remove('active'));
+
+                // Add active class to current
+                btn.classList.add('active');
+                document.getElementById(btn.dataset.tab).classList.add('active');
+            });
+        });
+    </script>
+
+    <!-- faqs tabs -->
+    <script>
+        function showTab(event, tabId) {
+            document.querySelectorAll('.cust_home_sec8 .tab-content > div').forEach(div => div.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            document.querySelectorAll('.cust_home_sec8 .tab-button').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+
+        function toggleAccordion(button) {
+            const content = button.nextElementSibling;
+            const isActive = content.classList.contains('active');
+
+            document.querySelectorAll('.cust_home_sec8 .accordion-content').forEach(div => div.classList.remove('active'));
+            document.querySelectorAll('.cust_home_sec8 .accordion-button').forEach(btn => btn.classList.remove('active'));
+
+            if (!isActive) {
+                button.classList.add('active');
+                content.classList.add('active');
+            }
+        }
+    </script>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+       <!-- jQuery & Slick JS CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <!-- Initialize Slick -->
+    <script>
+        $(document).ready(function () {
+            $('.testimonial-slider').slick({
+                dots: true,
+                arrows: false,
+                infinite: true,
+                speed: 500,
+                slidesToShow: 3,
+                slidesToScroll: 3,
+                responsive: [
+                    {
+                        breakpoint: 992,
+                        settings: { slidesToShow: 2,  slidesToScroll: 2 }
+                    },
+                    {
+                        breakpoint: 540,
+                        settings: { slidesToShow: 1,  slidesToScroll: 1 }
+                    }
+                ]
+            });
+        });
+    </script>
+</body>
+
+</html>
